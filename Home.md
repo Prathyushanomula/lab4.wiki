@@ -24,4 +24,8 @@ Unit testing is performed using Karma
 
 ![](https://github.com/Prathyushanomula/lab4/blob/master/documentation/a4-8.PNG)
 
+Ionic Android View
+
+![](https://github.com/Prathyushanomula/lab4/blob/master/documentation/ionic%20android%20view.PNG)
+
 ![](https://github.com/Prathyushanomula/lab4/blob/master/documentation/a4-9.PNG)
