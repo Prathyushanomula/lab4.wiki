@@ -1,8 +1,12 @@
 ### Welcome to the lab4 wiki!
 
+Created an ionic application having a login and registration pages:
+
 ![](https://github.com/Prathyushanomula/lab4/blob/master/documentation/a4-1.PNG)
 
 ![](https://github.com/Prathyushanomula/lab4/blob/master/documentation/a4-2.PNG)
+
+This page is mashup of two web sevices
 
 ![](https://github.com/Prathyushanomula/lab4/blob/master/documentation/m1.jpeg)
 
