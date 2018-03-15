@@ -6,6 +6,10 @@ Created an ionic application having a login and registration pages:
 
 ![](https://github.com/Prathyushanomula/lab4/blob/master/documentation/a4-2.PNG)
 
+Plugins used
+
+![](https://github.com/Prathyushanomula/lab4/blob/master/documentation/plugin.PNG)
+
 This page is mashup of two web sevices
 
 ![](https://github.com/Prathyushanomula/lab4/blob/master/documentation/m1.jpeg)
