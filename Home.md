@@ -1,3 +1,5 @@
 ### Welcome to the lab4 wiki!
 
 ![](https://github.com/Prathyushanomula/lab4/blob/master/documentation/a4-1.PNG)
+
+![](https://github.com/Prathyushanomula/lab4/blob/master/documentation/a4-2.PNG)
