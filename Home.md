@@ -10,6 +10,8 @@
 
 ![](https://github.com/Prathyushanomula/lab4/blob/master/documentation/m3.jpeg)
 
+![](https://github.com/Prathyushanomula/lab4/blob/master/documentation/m4.jpeg)
+
 ![](https://github.com/Prathyushanomula/lab4/blob/master/documentation/a4-4.PNG)
 
 ![](https://github.com/Prathyushanomula/lab4/blob/master/documentation/a4-8.PNG)
