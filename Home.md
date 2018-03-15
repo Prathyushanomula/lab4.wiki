@@ -3,3 +3,5 @@
 ![](https://github.com/Prathyushanomula/lab4/blob/master/documentation/a4-1.PNG)
 
 ![](https://github.com/Prathyushanomula/lab4/blob/master/documentation/a4-2.PNG)
+
+![](https://github.com/Prathyushanomula/lab4/blob/master/documentation/a4-4.PNG)
